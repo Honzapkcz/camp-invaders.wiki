@@ -7,7 +7,7 @@ The project is located in src/ folder and contains following:
 - **Assets/** 
   Contains all images
 - **Scripts/**
-  Containss all scripts and themes
+  Contains all scripts and themes
 - **Scenes/**
   Contains all scenes and theme boxes
 - **Sounds/**
